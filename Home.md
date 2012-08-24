@@ -6,6 +6,11 @@ Carto is used by:
 * [CartoDB](http://cartodb.com/)
 * Mapnik, in [carto-parser](https://github.com/rundel/carto-parser)
 
+Examples and docs
+
+* [/carto](http://mapbox.com/carto)
+* [osm-bright: a full street layer in Carto](https://github.com/mapbox/osm-bright)
+
 Some meta-carto tools
 
 * [Convert GeoTools CLR to Carto](https://gist.github.com/3452148)
