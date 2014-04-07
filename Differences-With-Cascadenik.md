@@ -47,3 +47,29 @@ Cascadenik MML
 # MSS
 
  - `line-inline` and `line-outline` have been removed from the language, because [attachments](https://github.com/mapbox/carto#attachments-and-instances) are capable of the same trick.
+
+## text-name
+
+Instead of the name attribute of the [TextSymbolizer](http://trac.mapnik.org/wiki/TextSymbolizer) and [ShieldSymbolizer](http://trac.mapnik.org/wiki/ShieldSymbolizer) being a part of the selector (like in Cascadenik), it is a property of a rule. Thus the evaluation is less complex and one can use expressions in names.
+
+<table>
+  <tr>
+    <th>cascadenik</th>
+    <th>CartoCSS</th>
+  </tr>
+  <tr>
+    <td valign='top'>
+      <pre>
+#world NAME {
+  text-face-name: "Arial";
+}</pre>
+    </td>
+    <td valign='top'>
+      <pre>
+#world {
+  text-name: "NAME";
+  text-face-name: "Arial";
+}</pre>
+    </td>
+  </tr>
+</table>
