@@ -46,4 +46,4 @@ Cascadenik MML
 
 # MSS
 
- - `line-inline` and `line-outline` have been removed from the language, because attachments are capable of the same trick.
+ - `line-inline` and `line-outline` have been removed from the language, because [attachments](https://github.com/mapbox/carto#attachments-and-instances) are capable of the same trick.
