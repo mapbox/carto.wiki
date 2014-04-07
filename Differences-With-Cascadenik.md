@@ -1,5 +1,4 @@
 ## MML
-_incompatibility_
 
 * MML files are assumed to be JSON, not XML. The files are near-identical
   to the XML files accepted by Cascadenik, just translated into JSON.
@@ -44,3 +43,7 @@ Cascadenik MML
     &lt;/Datasource&gt;
 &lt;/Layer&gt;
 &lt;/Map&gt;</pre>
+
+# MSS
+
+ - `line-inline` and `line-outline` have been removed from the language, because attachments are capable of the same trick.
