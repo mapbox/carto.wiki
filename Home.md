@@ -4,6 +4,7 @@ Carto is used by:
 
 * [TileMill](http://mapbox.com/tilemill/)
 * [CartoDB](http://cartodb.com/)
+* [Magnacarto](https://github.com/omniscale/magnacarto)
 * Mapnik, in [carto-parser](https://github.com/rundel/carto-parser)
 
 Examples and docs
